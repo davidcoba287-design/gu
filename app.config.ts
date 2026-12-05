@@ -1,3 +1,3 @@
 export default {
-  logoUrl: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=256&q=80",
+  logoUrl: "https://files.manuscdn.com/user_upload_by_module/session_file/310519664106892587/edNOMtWaBHUjgSkL.svg",
 };

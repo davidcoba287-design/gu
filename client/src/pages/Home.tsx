@@ -83,7 +83,7 @@ const serviceItems = [
 function Logo() {
   return (
     <a href="#start" className="brand-mark" aria-label="Movie's Hüttenzauber – Startseite">
-      <span className="brand-flame"><Flame size={19} fill="currentColor" strokeWidth={2.5} /></span>
+      <span className="brand-logo-wrap"><img className="brand-logo" src="/logo-mark.svg" alt="" /></span>
       <span>
         <span className="brand-overline">Imbiss & Catering</span>
         <span className="brand-name">Movie's <em>Hüttenzauber</em></span>
